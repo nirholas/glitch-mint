@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate deterministic glitch-art SVGs from a phrase and mint seed.
+Store your phrase in a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not draw glitch art, take a seed or mint anything.
 
 ## User flow
 

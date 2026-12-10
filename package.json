@@ -1,6 +1,27 @@
 {
   "name": "glitch-mint",
   "version": "0.1.0",
+  "description": "Static browser tool that stores your phrase in a SHA-256 hashed JSON record and measures it against Solana's 4,096-byte transaction v1 limit. It does not generate glitch art or mint NFTs; the render field is a fixed label. Runs locally.",
+  "keywords": [
+    "sha256",
+    "content-hash",
+    "sha256",
+    "web-crypto",
+    "solana",
+    "transaction-v1",
+    "wallet-standard",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/glitch-mint/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/glitch-mint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/glitch-mint/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

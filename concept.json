@@ -2,7 +2,7 @@
   "slug": "glitch-mint",
   "name": "Glitch Mint",
   "kind": "art",
-  "description": "Generate deterministic glitch-art SVGs from a phrase and mint seed.",
+  "description": "Static browser tool that stores your phrase in a SHA-256 hashed JSON record and measures it against Solana's 4,096-byte transaction v1 limit. It does not generate glitch art or mint NFTs; the render field is a fixed label. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,
